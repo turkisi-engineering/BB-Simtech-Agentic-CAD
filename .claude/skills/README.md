@@ -15,4 +15,16 @@ Naming:
 
 Keep skill folders directly in this folder (one level) so Claude Code finds them.
 
-_No skills yet._
+## Installed
+
+| Skill | Tool | Source |
+|---|---|---|
+| `solidcraft-modeling` | SolidCraft | tangency-labs/solidcraft (see `solidcraft/LICENSES/SOURCE.md`) |
+| `solidcraft-editing` | SolidCraft | same |
+| `solidcraft-checking` | SolidCraft | same |
+| `solidcraft-sheetmetal` | SolidCraft | same |
+| `solidcraft-mechanisms` | SolidCraft | same |
+| `solidcraft-reporting` | SolidCraft | same |
+| `solidcraft-plugins` | SolidCraft | same |
+
+Copied skills keep their upstream text; only links were adjusted (listed in the source file).
