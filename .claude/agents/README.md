@@ -14,4 +14,11 @@ Naming:
 
 Keep files directly in this folder (no subfolders) so Claude Code finds them.
 
-_No agents yet._
+## Installed
+
+| Agent | Tool | Role |
+|---|---|---|
+| `build123d-designer` | build123d | writes `projects/<task>/model.py`, runs, measures, exports |
+| `build123d-reviewer` | build123d | independent measured APPROVED/REVISE verdict (read-only) |
+| `freecad-designer` | FreeCAD | headless FreeCAD 1.1 script, measures, saves .FCStd + STEP/STL |
+| `freecad-reviewer` | FreeCAD | independent measured verdict (read-only) |

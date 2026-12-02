@@ -26,5 +26,14 @@ Keep skill folders directly in this folder (one level) so Claude Code finds them
 | `solidcraft-mechanisms` | SolidCraft | same |
 | `solidcraft-reporting` | SolidCraft | same |
 | `solidcraft-plugins` | SolidCraft | same |
+| `build123d-modeling` | build123d | own text + text-to-cad, VibeCAD, gumyr/build123d, taucad/tau (see `build123d/LICENSES/SOURCE.md`) |
+| `build123d-selection` | build123d | same |
+| `build123d-checking` | build123d | same + pzfreo/build123d-mcp, Too Tall Toby eval set |
+| `build123d-standard-parts` | build123d | same + bd_warehouse docs (bd_warehouse not installed yet) |
+| `build123d-drawing-export` | build123d | same |
+| `freecad-scripting` | FreeCAD | own text + BaratiLab/mechanical-engineering-skills, FreeCAD wiki (see `freecad/LICENSES/SOURCE.md`) |
+| `freecad-partdesign` | FreeCAD | same |
+| `freecad-checking` | FreeCAD | same |
+| `freecad-standard-features` | FreeCAD | same + bd_warehouse size tables |
 
 Copied skills keep their upstream text; only links were adjusted (listed in the source file).

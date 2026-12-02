@@ -58,5 +58,5 @@ Each tool folder has the same layout:
 - Do not invent commands, versions or results. If a skill or doc is missing,
   say so.
 
-> Status: SolidCraft skills and guide in place (`solidcraft/CLAUDE.md`).
-> FreeCAD and build123d guides, and all agents, are still to be added.
+> Status: SolidCraft, FreeCAD and build123d guides and skills are in place;
+> FreeCAD and build123d each have a designer and a reviewer agent.
