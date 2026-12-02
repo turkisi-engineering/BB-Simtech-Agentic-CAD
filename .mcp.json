@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "solidcraft": {
+      "command": "uvx",
+      "args": ["solidcraft@0.53.0", "mcp", "--allow-path", "projects"]
+    }
+  }
+}
