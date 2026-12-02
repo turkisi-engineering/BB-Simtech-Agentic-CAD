@@ -1,0 +1,63 @@
+{
+ "object": "Body",
+ "checks": [
+  {
+   "metric": "valid",
+   "expected": true
+  },
+  {
+   "metric": "solids",
+   "expected": 1
+  },
+  {
+   "metric": "volume",
+   "expected": 23528.76,
+   "tol": 0.5
+  },
+  {
+   "metric": "bbox_x",
+   "expected": 80,
+   "tol": 0.01
+  },
+  {
+   "metric": "bbox_y",
+   "expected": 50,
+   "tol": 0.01
+  },
+  {
+   "metric": "bbox_z",
+   "expected": 6,
+   "tol": 0.01
+  },
+  {
+   "metric": "bbox_min",
+   "expected": [
+    -40,
+    -25,
+    0
+   ],
+   "tol": 0.01
+  },
+  {
+   "metric": "hole_count",
+   "expected": 1,
+   "diameter": 10,
+   "tol": 0.01
+  },
+  {
+   "metric": "hole",
+   "diameter": 10,
+   "at": [
+    0,
+    0,
+    3
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "tol": 0.01
+  }
+ ]
+}
